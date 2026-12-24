@@ -111,7 +111,7 @@ Một implementation khác có thể đi đường khác: file schema riêng, ma
 
 ## Khi nào KHÔNG nên dùng
 
-- Schema đổi liên tục. Mọi sửa đổi phải giữ nguyên thứ tự field và không xoá field ở giữa; field chỉ được thêm hoặc bớt ở cuối.
+- Schema đổi liên tục. Mọi sửa đổi phải giữ nguyên thứ tự field và không xoá field ở giữa; field chỉ được thêm hoặc bớt ở cuối Model ngoài cùng. Model lồng trong field hoặc trong Array phải giữ nguyên ở hai bên.
 - Có nhiều field "optional". v1.1 không có Optional/Nullable.
 
 Nếu rơi vào một trong hai trường hợp trên, hãy dùng Protobuf.

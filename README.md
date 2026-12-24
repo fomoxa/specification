@@ -111,7 +111,7 @@ Another implementation may take a different route, such as a separate schema fil
 
 ## When NOT to use it
 
-- The schema changes constantly. Every edit must preserve field order and must not delete fields from the middle; fields may only be added or removed at the end.
+- The schema changes constantly. Every edit must preserve field order and must not delete fields from the middle; fields may only be added or removed at the end of the outermost Model. A Model nested in a field or an Array must stay the same on both sides.
 - There are many "optional" fields. v1.1 has no Optional and no Nullable.
 
 If either applies, use Protobuf.
